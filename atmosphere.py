@@ -11,6 +11,7 @@ def atmosphere(altitude_m):
     rho = P / (R * T)                      # air density from the ideal gas law
     return T, P, rho
 
-for h in [0, 1000, 5000, 10000]:
-    T, P, rho = atmosphere(h)
-    print(f"{h:>6} m | {T - 273.15:6.1f} °C | {P/1000:6.1f} kPa | {rho:.3f} kg/m³")
+if __name__ == "__main__":
+    for h in [0, 1000, 5000, 10000]:
+        T, P, rho = atmosphere(h)
+        print(f"{h:>6} m | {T - 273.15:6.1f} °C | {P/1000:6.1f} kPa | {rho:.3f} kg/m³")
